@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easy-mkv-extractor"
+version = "0.1.0"
+description = "Extract all tracks from an MKV file into separate files using mkvextract"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "rich>=13.0.0",
+    "typer>=0.12.0",
+]
+
+[project.scripts]
+easy-mkv-extractor = "extract:app"
+
+[tool.setuptools]
+py-modules = ["extract"]
